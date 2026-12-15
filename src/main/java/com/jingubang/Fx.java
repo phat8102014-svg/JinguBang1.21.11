@@ -20,7 +20,6 @@ import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.TamableAnimal;
-import net.minecraft.world.entity.animal.horse.Horse;
 import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
@@ -227,9 +226,9 @@ public final class Fx {
 	// ------------------------------------------------------------------ ngựa Cân Đẩu Vân
 
 	public static final class Ride implements Effect {
-		final ServerLevel level; final Horse horse; final ServerPlayer player; int left; int age = 0;
+		final ServerLevel level; final Entity horse; final ServerPlayer player; int left; int age = 0;
 
-		public Ride(ServerLevel level, Horse horse, ServerPlayer player, int lifetime) {
+		public Ride(ServerLevel level, Entity horse, ServerPlayer player, int lifetime) {
 			this.level = level; this.horse = horse; this.player = player; this.left = lifetime;
 		}
 

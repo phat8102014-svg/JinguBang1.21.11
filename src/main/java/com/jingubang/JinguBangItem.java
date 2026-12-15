@@ -11,7 +11,6 @@ import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.Attributes;
-import net.minecraft.world.entity.animal.horse.Horse;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -34,7 +33,7 @@ public class JinguBangItem extends Item {
 			return InteractionResult.PASS;
 		}
 		if (level instanceof ServerLevel sl && player instanceof ServerPlayer sp) {
-			Horse horse = EntityType.HORSE.create(sl, EntitySpawnReason.MOB_SUMMONED);
+			var horse = EntityType.HORSE.create(sl, EntitySpawnReason.MOB_SUMMONED);
 			if (horse == null) return InteractionResult.FAIL;
 
 			horse.setPos(sp.getX(), sp.getY(), sp.getZ());
